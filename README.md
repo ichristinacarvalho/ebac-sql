@@ -1,0 +1,21 @@
+# 🗄️ Exercícios de SQL – EBAC
+
+Exercícios de banco de dados relacional com **MySQL**, desenvolvidos durante o curso **Desenvolvimento Full Stack da EBAC** (em andamento).
+
+## 📂 Exercícios
+
+| Pasta | O que tem |
+|---|---|
+| [restaurante](restaurante/) | Modelagem do banco de um restaurante: tabelas de funcionários, clientes, produtos, pedidos e informações dos produtos, com chaves primárias e estrangeiras. |
+
+## 🛠️ Ferramentas
+- MySQL
+- MySQL Workbench
+
+## ▶️ Como executar
+1. Abra o MySQL Workbench e conecte ao seu servidor MySQL.
+2. Abra o arquivo `.sql` do exercício (**File → Open SQL Script**).
+3. Execute o script inteiro com o ícone do raio ⚡.
+
+---
+Feito por **Isabella Christina** durante a formação Full Stack na EBAC.
