@@ -7,6 +7,7 @@ Exercícios de banco de dados relacional com **MySQL**, desenvolvidos durante o 
 | Pasta | O que tem |
 |---|---|
 | [restaurante](restaurante/) | Modelagem do banco de um restaurante: tabelas de funcionários, clientes, produtos, pedidos e informações dos produtos, com chaves primárias e estrangeiras. |
+| [manipulacao_restaurante](manipulacao_restaurante/) | Manipulação de dados (DML) do restaurante: inserção de registros em lote (INSERT), consultas de verificação (SELECT), atualizações de registros (UPDATE) e exclusões (DELETE). |
 
 ## 🛠️ Ferramentas
 - MySQL
