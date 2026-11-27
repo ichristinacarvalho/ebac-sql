@@ -70,7 +70,7 @@ VALUES ('Feijoada', 'Feijoada completa com arroz, farofa, couve e laranja.', 29.
 ('Pudim de Leite', 'Pudim de leite condensado com calda de caramelo.', 10.00, 'Sobremesa');
 
 -- Informacao dos produtos
-INSERT INTO info_produtos (id_info, ingredientes, fornecedor)
+INSERT INTO info_produtos (id_produto, ingredientes, fornecedor)
 VALUES (1, 'Feijão preto, carne seca, costelinha, linguiça, arroz, farinha, couve, laranja', 'Distribuidora Central'),
 (2, 'Picanha, alho, arroz, farofa, vinagrete', 'Carnes Boi Nobre'),
 (3, 'Peixe, camarão, leite de coco, azeite de dendê, arroz, farinha', 'Mar & Terra Distribuidora'),
@@ -160,3 +160,5 @@ UPDATE pedidos SET status = 'Concluido' WHERE data_pedido < '2024-07-06';
 
 -- Deletando funcionario
 DELETE FROM funcionarios WHERE cpf = '222.333.444-55';
+
+TRUNCATE TABLE info_produtos;
