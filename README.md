@@ -9,6 +9,7 @@ Exercícios de banco de dados relacional com **MySQL**, desenvolvidos durante o 
 | [restaurante](restaurante/) | Modelagem do banco de um restaurante: tabelas de funcionários, clientes, produtos, pedidos e informações dos produtos, com chaves primárias e estrangeiras. |
 | [pedidos-restaurante](pedidos-restaurante/) | Manipulação de dados (DML) do restaurante: inserção de registros em lote (INSERT), consultas de verificação (SELECT), atualizações de registros (UPDATE) e exclusões (DELETE). |
 | [consulta](consulta/) | Consultas de dados (DQL) do restaurante: filtros numéricos, de data e texto (`WHERE` e `LIKE`), ordenação múltipla (`ORDER BY`), paginação (`LIMIT` e `OFFSET`) e criação de tabela de backup (`CREATE TABLE AS SELECT`). |
+| [condicional](condicional/) | Consultas condicionais do restaurante: operadores lógicos e de comparação (`AND`, `OR`, `!=`, `IN`, `BETWEEN` e `LIKE`), tratamento de valores nulos (`IS NULL` e `IFNULL`) e classificações condicionais com `IF`. |
 
 ## 🛠️ Ferramentas
 - MySQL
