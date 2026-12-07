@@ -11,6 +11,7 @@ Exercícios de banco de dados relacional com **MySQL**, desenvolvidos durante o 
 | [consulta](consulta/) | Consultas de dados (DQL) do restaurante: filtros numéricos, de data e texto (`WHERE` e `LIKE`), ordenação múltipla (`ORDER BY`), paginação (`LIMIT` e `OFFSET`) e criação de tabela de backup (`CREATE TABLE AS SELECT`). |
 | [condicional](condicional/) | Consultas condicionais do restaurante: operadores lógicos e de comparação (`AND`, `OR`, `!=`, `IN`, `BETWEEN` e `LIKE`), tratamento de valores nulos (`IS NULL` e `IFNULL`) e classificações condicionais com `IF`. |
 | [agregacao](agregacao/) | Funções de agregação do restaurante: contagens totais e distintas (`COUNT` e `DISTINCT`), cálculos estatísticos (`AVG`, `ROUND`, `MIN` e `MAX`), ranking dos produtos mais caros e agrupamentos com filtro (`GROUP BY` e `HAVING`). |
+| [multiplas_tabelas](multiplas_tabelas/) | Consultas em múltiplas tabelas do restaurante: junções entre tabelas (`INNER JOIN` e `LEFT JOIN`), identificação de clientes sem pedidos, contagem de pedidos por cliente e cálculo do valor total de cada pedido. |
 
 ## 🛠️ Ferramentas
 - MySQL
